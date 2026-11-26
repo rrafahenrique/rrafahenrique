@@ -1,7 +1,5 @@
 <h1 align="center"> Olá, Bem Vindo(a) 👋 </h1>
 
-<img src="pc-introducao.png" alt="img_pc" min-width="350px" max-width="350px" width="350px" align="right">
-
 Sou formado em **Física**, atualmente atuo na área de **Ciência de Dados** e **Machine Learning**. 
 
 Tenho interesse em utilizar dados e métodos estatísticos para compreender problemas, identificar padrões e gerar insights que auxiliem na tomada de decisões. Ao longo da minha jornada, desenvolvi projetos envolvendo **análise exploratória de dados**, **modelagem preditiva**, **segmentação de clientes**, **detecção de anomalias** e **experimentação estatística**. Trabalho principalmente com **Python** e **SQL**, e ferramentas para manipulação, análise, modelagem e visualização de dados.
