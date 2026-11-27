@@ -7,7 +7,7 @@ Tenho interesse em utilizar dados e métodos estatísticos para compreender prob
 Este perfil reúne projetos práticos que desenvolvo para aplicar conhecimentos, explorar novas tecnologias e aprimorar minhas habilidades na área de dados. 
 
 ## Áreas de conhecimento
-<img src="area-conhecimento.png" alt="img_pc" min-width="350px" max-width="350px" width="350px" align="right">
+<img src="area-conhecimento.png" alt="img_pc" min-width="350px" max-width="250px" width="250px" align="right">
 
 - **Análise de Dados**: análise exploratória (EDA), tratamento de dados, análise de indicadores (KPIs).
 - **Machine Learning**: classificação, regressão, clusterização e detecção de anomalias.
